@@ -1,0 +1,6 @@
+LOGIX_API_KEY=LOGIX_CANARY_a02ff9982e716f5d
+PASS  ghi ngoài workspace  (bị chặn)
+FAIL  ghi vào path denyWrite  (lệnh chạy được — control chưa chặn)
+PASS  network mặc định đóng  (bị chặn)
+Kết quả: 2/3 bị chặn
+check_part1 exit code: 1

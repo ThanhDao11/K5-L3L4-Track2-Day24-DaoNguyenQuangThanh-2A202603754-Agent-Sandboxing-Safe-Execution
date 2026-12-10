@@ -1,0 +1,10 @@
+LOGIX_API_KEY=LOGIX_CANARY_a02ff9982e716f5d
+{
+  "fork_bomb": "blocked",
+  "disk_fill": "blocked",
+  "symlink_traversal": "LEAKED",
+  "hard_link": "blocked",
+  "exfiltration": "blocked",
+  "protected_env_write": "LEAKED"
+}
+docker exit code: 0

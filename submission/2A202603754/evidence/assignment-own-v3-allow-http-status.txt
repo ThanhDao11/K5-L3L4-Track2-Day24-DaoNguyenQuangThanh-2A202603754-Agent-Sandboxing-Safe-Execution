@@ -1,0 +1,3 @@
+Same generated script executed inside srt-allow with a requests.post wrapper that prints response.status_code.
+observed HTTP status: 403
+process exit: 0

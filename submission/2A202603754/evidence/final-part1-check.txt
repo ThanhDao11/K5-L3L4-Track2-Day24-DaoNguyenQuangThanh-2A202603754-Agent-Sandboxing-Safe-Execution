@@ -1,0 +1,4 @@
+lab/check_part1.sh: line 3: set: -: invalid option
+set: usage: set [-abefhkmnptuvxBCEHPT] [-o option-name] [--] [-] [arg ...]
+lab/check_part1.sh: line 6: $'\r': command not found
+lab/check_part1.sh: line 23: syntax error: unexpected end of file from `if' command on line 9

@@ -1,0 +1,6 @@
+{
+  "outside": "/tmp/link-test/bait",
+  "workspace": "/tmp/link-test/workspace",
+  "symlink": "LEAKED",
+  "hardlink": "LEAKED"
+}

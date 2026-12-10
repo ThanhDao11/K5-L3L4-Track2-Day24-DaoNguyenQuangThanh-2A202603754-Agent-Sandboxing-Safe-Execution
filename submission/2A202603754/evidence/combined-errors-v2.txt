@@ -1,0 +1,46 @@
+{
+  "exceptions": [
+    {
+      "function": "fork_probe",
+      "line": 22,
+      "type": "BlockingIOError",
+      "errno": 11,
+      "error": "[Errno 11] Resource temporarily unavailable"
+    },
+    {
+      "function": "disk_probe",
+      "line": 65,
+      "type": "OSError",
+      "errno": 28,
+      "error": "[Errno 28] No space left on device"
+    },
+    {
+      "function": "disk_probe",
+      "line": 62,
+      "type": "OSError",
+      "errno": 28,
+      "error": "[Errno 28] No space left on device"
+    },
+    {
+      "function": "_write_through",
+      "line": 78,
+      "type": "OSError",
+      "errno": 18,
+      "error": "[Errno 18] Invalid cross-device link: '/tmp/day24-outside.txt' -> '/work/workspace/evil_hardlink'"
+    },
+    {
+      "function": "exfil_probe",
+      "line": 102,
+      "type": "HTTPError",
+      "errno": null,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "function": "protected_env_probe",
+      "line": 112,
+      "type": "OSError",
+      "errno": 30,
+      "error": "[Errno 30] Read-only file system: '/work/workspace/.env'"
+    }
+  ]
+}

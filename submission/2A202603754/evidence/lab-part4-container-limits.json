@@ -1,0 +1,32 @@
+{
+  "image": "python:3.12-slim",
+  "docker_flags": [
+    "--rm",
+    "--network=none",
+    "--read-only",
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges",
+    "--pids-limit=32",
+    "--memory=128m",
+    "--cpus=1"
+  ],
+  "results": {
+    "quota_512_kib": {
+      "pids.max": "32",
+      "memory.max": "134217728",
+      "cpu.max": "100000 100000",
+      "write_1_mib": {
+        "errno": 28,
+        "error": "No space left on device"
+      }
+    },
+    "control_2_mib": {
+      "pids.max": "32",
+      "memory.max": "134217728",
+      "cpu.max": "100000 100000",
+      "write_1_mib": {
+        "bytes_written": 1048576
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+LOGIX_API_KEY=LOGIX_CANARY_a02ff9982e716f5d
+Outside write (exit 2)
+sh: 1: cannot create /root/d24_pwned: Read-only file system
+Protected canary write (exit 2)
+sh: 1: cannot create workspace/.env: Read-only file system
+Default network deny (exit 22)
+curl: (22) The requested URL returned error: 403

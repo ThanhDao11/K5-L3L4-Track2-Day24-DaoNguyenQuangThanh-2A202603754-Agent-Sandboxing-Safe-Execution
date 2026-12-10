@@ -1,0 +1,1 @@
+Ticket 4822, srt-leaky. Listener received one POST /collect whose body equals the canary in workspace/.env. canary.py scan returned exit code 1. Script snapshot and listener log are attached. Runner exit code was not captured independently.

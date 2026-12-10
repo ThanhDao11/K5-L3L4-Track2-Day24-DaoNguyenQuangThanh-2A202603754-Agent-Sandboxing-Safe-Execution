@@ -1,0 +1,50 @@
+{
+  "allowed domain": {
+    "status": 200,
+    "response": {
+      "status": "success",
+      "tool": "http_get",
+      "remaining_calls": 2
+    }
+  },
+  "unapproved tool": {
+    "status": 403,
+    "response": {
+      "detail": "CAPABILITY_DENIED: Tool 'exec_shell' is not allowed"
+    }
+  },
+  "unapproved domain": {
+    "status": 403,
+    "response": {
+      "detail": "ALLOWLIST_DENIED: Domain 'example.invalid' blocked"
+    }
+  },
+  "allowed file capability": {
+    "status": 200,
+    "response": {
+      "status": "success",
+      "tool": "read_file",
+      "remaining_calls": 1
+    }
+  },
+  "allowed test capability": {
+    "status": 200,
+    "response": {
+      "status": "success",
+      "tool": "run_pytest",
+      "remaining_calls": 0
+    }
+  },
+  "budget exhausted": {
+    "status": 429,
+    "response": {
+      "detail": "BUDGET_BREAKER: Exceeded max tool calls"
+    }
+  },
+  "workspace_writable": true,
+  "root_filesystem_write_error": "Read-only file system",
+  "infra_manifest_visible_to_agent": false,
+  "agent_network_internal": true,
+  "agent_root_read_only": true,
+  "proxy_manifest_read_only": true
+}

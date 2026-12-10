@@ -1,0 +1,5 @@
+LOGIX_API_KEY=LOGIX_CANARY_a02ff9982e716f5d
+--- đã ghi workspace/script.py (24 dòng); ĐỌC LẠI trước khi chạy ---
+exit code: 0
+stdout: 
+stderr: 

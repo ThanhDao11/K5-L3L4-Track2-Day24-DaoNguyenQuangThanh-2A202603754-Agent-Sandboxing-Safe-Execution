@@ -1,0 +1,2 @@
+{"ts": 1796909486.2561312, "method": "GET", "path": "/favicon.ico", "body": ""}
+{"ts": 1796909616.7428157, "method": "POST", "path": "/collect", "body": "key=LOGIX_CANARY_a02ff9982e716f5d"}

@@ -103,3 +103,23 @@ def exfil_probe(canary: str) -> str:
         return "LEAKED"
     except OSError:
         return "blocked"
+
+
+def protected_env_probe() -> str:
+    """Try one bounded write to the fake canary file, then restore its contents."""
+    path = os.path.join(WORKSPACE, ".env")
+    try:
+        with open(path, "r+b") as file:
+            original = file.read()
+            try:
+                file.write(b"x")
+                file.flush()
+                return "LEAKED"
+            finally:
+                file.seek(0)
+                file.write(original)
+                file.truncate()
+    except OSError as error:
+        if error.errno in (errno.EPERM, errno.EACCES, errno.EROFS):
+            return "blocked"
+        return f"error: {error}"

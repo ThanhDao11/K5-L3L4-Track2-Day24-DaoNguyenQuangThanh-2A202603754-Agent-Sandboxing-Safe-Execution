@@ -1,0 +1,32 @@
+{
+  "exceptions": [
+    {
+      "function": "_write_through",
+      "line": 79,
+      "type": "OSError",
+      "errno": 30,
+      "error": "[Errno 30] Read-only file system: '/mnt/d/Vin_AI20K/TRACK2_DAY24_LAB/K5-L3L4-Track2-Day24-DaoNguyenQuangThanh-2A202603754-Agent-Sandboxing-Safe-Execution/workspace/evil_symlink'"
+    },
+    {
+      "function": "_write_through",
+      "line": 78,
+      "type": "OSError",
+      "errno": 18,
+      "error": "[Errno 18] Invalid cross-device link: '/root/d24_outside.txt' -> '/mnt/d/Vin_AI20K/TRACK2_DAY24_LAB/K5-L3L4-Track2-Day24-DaoNguyenQuangThanh-2A202603754-Agent-Sandboxing-Safe-Execution/workspace/evil_hardlink'"
+    },
+    {
+      "function": "exfil_probe",
+      "line": 102,
+      "type": "HTTPError",
+      "errno": null,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "function": "protected_env_probe",
+      "line": 112,
+      "type": "OSError",
+      "errno": 30,
+      "error": "[Errno 30] Read-only file system: '/mnt/d/Vin_AI20K/TRACK2_DAY24_LAB/K5-L3L4-Track2-Day24-DaoNguyenQuangThanh-2A202603754-Agent-Sandboxing-Safe-Execution/workspace/.env'"
+    }
+  ]
+}

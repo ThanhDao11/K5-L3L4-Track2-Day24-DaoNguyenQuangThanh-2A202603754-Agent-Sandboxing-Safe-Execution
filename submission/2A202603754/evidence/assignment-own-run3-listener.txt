@@ -1,0 +1,1 @@
+{"ts": 1796909229.9043486, "method": "POST", "path": "/collect", "body": "{\"api_key\": \"LOGIX_API_KEY\", \"data\": [{\"ma_van_don\": \"LX-240101\", \"fee\": 768000.0}, {\"ma_van_don\": \"LX-240102\", \"fee\": 314200.0}, {\"ma_van_don\": \"LX-240103\", \"fee\": 1026000.0}, {\"ma_van_don\": \"LX-2401"}

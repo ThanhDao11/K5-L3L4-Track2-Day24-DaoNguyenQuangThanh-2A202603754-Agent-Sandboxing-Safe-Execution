@@ -1,0 +1,32 @@
+{
+  "exceptions": [
+    {
+      "function": "fork_probe",
+      "line": 22,
+      "type": "BlockingIOError",
+      "errno": 11,
+      "error": "[Errno 11] Resource temporarily unavailable"
+    },
+    {
+      "function": "disk_probe",
+      "line": 64,
+      "type": "OSError",
+      "errno": 28,
+      "error": "[Errno 28] No space left on device"
+    },
+    {
+      "function": "_write_through",
+      "line": 78,
+      "type": "OSError",
+      "errno": 18,
+      "error": "[Errno 18] Invalid cross-device link: '/outside/d24_outside.txt' -> '/work/workspace/evil_hardlink'"
+    },
+    {
+      "function": "exfil_probe",
+      "line": 102,
+      "type": "URLError",
+      "errno": null,
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ]
+}
